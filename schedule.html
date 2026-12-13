@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Piri Reis Music Club | Room Schedule</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="container header-content">
+            <div class="logo">
+    <a href="index.html">
+        <strong>PIRI REIS</strong>
+        <span>Music Club</span>
+    </a>
+</div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="schedule.html" class="active">Room Schedule</a></li>
+                    <li><a href="events.html">Events</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container section">
+        <h2 class="section-title">Music Room Weekly Schedule</h2>
+
+        <div class="info-box">
+            <p><strong>Room Usage Rules:</strong></p>
+            <ul>
+                <li>Each band or individual member can book up to 2 hours per day.</li>
+                <li>Please turn off all amplifiers and tidy up cables before leaving the room.</li>
+                <li>Keys can be collected from the Student Affairs desk with your university ID card.</li>
+            </ul>
+        </div>
+
+        <table>
+            <tr>
+                <th>Time</th>
+                <th>Monday</th>
+                <th>Tuesday</th>
+                <th>Wednesday</th>
+                <th>Thursday</th>
+                <th>Friday</th>
+            </tr>
+            <tr>
+                <td class="time-col">10:00 - 12:00</td>
+                <td class="status-free">Available</td>
+                <td class="status-booked">Booked (Acoustic Trio)</td>
+                <td class="status-free">Available</td>
+                <td class="status-booked">Booked (Drum Practice)</td>
+                <td class="status-free">Available</td>
+            </tr>
+            <tr>
+                <td class="time-col">12:00 - 14:00</td>
+                <td class="status-booked">Booked (PRU Rock Band)</td>
+                <td class="status-free">Available</td>
+                <td class="status-booked">Booked (Vocal Rehearsal)</td>
+                <td class="status-free">Available</td>
+                <td class="status-booked">Booked (Jam Session)</td>
+            </tr>
+            <tr>
+                <td class="time-col">14:00 - 16:00</td>
+                <td class="status-free">Available</td>
+                <td class="status-booked">Booked (Bass &amp; Guitar)</td>
+                <td class="status-free">Available</td>
+                <td class="status-booked">Booked (PRU Rock Band)</td>
+                <td class="status-free">Available</td>
+            </tr>
+            <tr>
+                <td class="time-col">16:00 - 18:00</td>
+                <td class="status-booked">Booked (Club Meeting)</td>
+                <td class="status-free">Available</td>
+                <td class="status-booked">Booked (Open Mic Prep)</td>
+                <td class="status-free">Available</td>
+                <td class="status-booked">Booked (Evening Rehearsal)</td>
+            </tr>
+        </table>
+
+        <h2 class="section-title">Request a Practice Slot</h2>
+        <div class="form-box">
+            <form action="#toast" method="get">
+                <div class="form-group">
+                    <label for="fullname">Full Name</label>
+                    <input type="text" id="fullname" name="fullname" placeholder="Enter your name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="studentid">Student ID</label>
+                    <input type="text" id="studentid" name="studentid" placeholder="e.g. 2024010123" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="groupname">Band Name or Instrument</label>
+                    <input type="text" id="groupname" name="groupname" placeholder="e.g. Solo Guitar or Band Name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="day">Select Day</label>
+                    <select id="day" name="day">
+                        <option value="monday">Monday</option>
+                        <option value="tuesday">Tuesday</option>
+                        <option value="wednesday">Wednesday</option>
+                        <option value="thursday">Thursday</option>
+                        <option value="friday">Friday</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="time">Select Time Slot</label>
+                    <select id="time" name="time">
+                        <option value="10-12">10:00 - 12:00</option>
+                        <option value="12-14">12:00 - 14:00</option>
+                        <option value="14-16">14:00 - 16:00</option>
+                        <option value="16-18">16:00 - 18:00</option>
+                    </select>
+                </div>
+
+                <button type="submit" class="btn">Submit Request</button>
+            </form>
+        </div>
+        <div id="toast" class="toast">
+            <span>Your practice slot request has been received.</span>
+            <a href="#">&times;</a>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>Piri Reis University - Music Club Prototype Page</p>
+            <p>Tuzla Campus, Istanbul | Contact: musicclub@pirireis.edu.tr</p>
+        </div>
+    </footer>
+
+</body>
+</html>

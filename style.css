@@ -1,0 +1,336 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f7f9fc;
+    color: #222222;
+    line-height: 1.6;
+}
+
+header {
+    background-color: white;
+    padding: 15px 25px;
+    border-bottom: 1px solid #e5e7eb;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+.header-content {
+    max-width: 960px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo a {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    color: #142a52;
+}
+
+.logo strong {
+    font-size: 20px;
+    letter-spacing: 1px;
+    padding-right: 12px;
+    border-right: 2px solid #142a52;
+}
+
+.logo span {
+    font-size: 18px;
+    padding-left: 12px;
+    color: #4b5563;
+}
+
+.logo a:hover span {
+    color: #0066ff;
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 12px;
+}
+
+nav a {
+    color: #142a52;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 15px;
+    padding: 8px 14px;
+    border-radius: 6px;
+}
+
+nav a:hover {
+    background-color: #eef4ff;
+    color: #0066ff;
+}
+
+nav a.active {
+    background-color: #0066ff;
+    color: white;
+}
+
+section {
+    background-image: linear-gradient(rgba(20, 42, 82, 0.72), rgba(0, 102, 255, 0.6)), url("https://pirireis.edu.tr/wp-content/uploads/2024/08/slide-image-2-scaled-1.webp");
+    background-size: cover;
+    background-position: center bottom;
+    background-attachment: fixed;
+    color: white;
+    text-align: center;
+    padding: 95px 20px;
+}
+
+section h2 {
+    font-size: 30px;
+    margin-top: 0;
+    margin-bottom: 15px;
+}
+
+section p {
+    max-width: 620px;
+    margin: 0 auto 25px auto;
+    color: #eaf2ff;
+}
+
+section a {
+    display: inline-block;
+    background-color: rgba(255, 255, 255, 0.15);
+    color: white;
+    text-decoration: none;
+    padding: 12px 24px;
+    font-weight: bold;
+    border: 2px solid white;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+section a:hover {
+    background-color: #0066ff;
+    border-color: #0066ff;
+}
+
+button {
+    background-color: #0066ff;
+    color: white;
+    padding: 11px 24px;
+    font-weight: bold;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+button:hover {
+    background-color: #0052cc;
+}
+
+main {
+    width: 90%;
+    max-width: 960px;
+    margin: 35px auto;
+}
+
+main h2 {
+    color: #142a52;
+    font-size: 22px;
+    border-left: 4px solid #0066ff;
+    padding-left: 12px;
+    margin-top: 30px;
+    margin-bottom: 18px;
+}
+
+main h3 {
+    color: #142a52;
+    margin-top: 0;
+    margin-bottom: 8px;
+}
+
+main ul {
+    padding-left: 20px;
+}
+
+main li {
+    margin-bottom: 6px;
+    font-size: 14px;
+}
+
+.info-box {
+    background-color: white;
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+    padding: 22px;
+    margin-bottom: 25px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03);
+}
+
+.card-row {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background-color: white;
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+    padding: 22px;
+    flex: 1;
+    min-width: 250px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03);
+}
+
+.card p {
+    font-size: 14px;
+    color: #4b5563;
+    margin-bottom: 0;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+    margin-bottom: 35px;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+th,
+td {
+    border: 1px solid #e5e7eb;
+    padding: 12px;
+    text-align: center;
+    font-size: 14px;
+}
+
+th {
+    background-color: #142a52;
+    color: white;
+}
+
+.time-col {
+    background-color: #f8fafc;
+    font-weight: bold;
+    color: #142a52;
+}
+
+.status-free {
+    background-color: #e8f1ff;
+    color: #0052cc;
+    font-weight: bold;
+}
+
+.status-booked {
+    background-color: #f3f4f6;
+    color: #6b7280;
+}
+
+form {
+    background-color: white;
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+    padding: 24px;
+    max-width: 550px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+form div {
+    margin-bottom: 16px;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    color: #0066ff;
+    margin-bottom: 6px;
+    font-size: 14px;
+}
+
+input,
+select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    box-sizing: border-box;
+    font-size: 14px;
+}
+
+input:focus,
+select:focus {
+    outline: none;
+    border-color: #0066ff;
+}
+
+.event-card {
+    background-color: white;
+    border: 1px solid #e5e7eb;
+    border-top: 4px solid #0066ff;
+    border-radius: 10px;
+    padding: 22px;
+    margin-bottom: 18px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03);
+}
+
+.event-date {
+    display: inline-block;
+    background-color: #e8f1ff;
+    color: #0052cc;
+    font-weight: bold;
+    font-size: 12px;
+    padding: 4px 10px;
+    border-radius: 6px;
+    margin-bottom: 10px;
+}
+
+.event-meta {
+    font-size: 13px;
+    color: #6b7280;
+    font-weight: bold;
+    margin-top: 0;
+}
+
+.toast {
+    display: none;
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    background-color: #142a52;
+    color: white;
+    padding: 14px 20px;
+    border-radius: 8px;
+    border-left: 5px solid #0066ff;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.15);
+    font-size: 14px;
+}
+
+.toast:target {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.toast a {
+    color: #93c5fd;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+footer {
+    background-color: #142a52;
+    color: #cbd5e1;
+    text-align: center;
+    padding: 22px;
+    margin-top: 45px;
+    font-size: 13px;
+    border-top: 3px solid #0066ff;
+}
+
+footer p {
+    margin: 4px 0;
+}
